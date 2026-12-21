@@ -1,0 +1,252 @@
+
+.analysis-page {
+  width: 100%;
+}
+
+.analysis-stats {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 18px;
+  margin-bottom: 22px;
+}
+
+.analysis-stat-card {
+  background: white;
+  padding: 22px;
+  border: 1px solid #eeebf3;
+  border-radius: 14px;
+  box-shadow: 0 3px 12px rgba(50, 30, 90, 0.03);
+}
+
+.analysis-stat-card p {
+  color: #8f899e;
+  font-size: 13px;
+  margin: 0;
+}
+
+.analysis-stat-card h2 {
+  color: #7557D9;
+  font-size: 27px;
+  margin: 13px 0 8px;
+}
+
+.analysis-stat-card span {
+  color: #aaa3b3;
+  font-size: 12px;
+}
+
+.analysis-chart-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 20px;
+}
+
+.analysis-panel {
+  min-width: 0;
+  background: white;
+  padding: 23px;
+  border: 1px solid #eeebf3;
+  border-radius: 14px;
+  box-shadow: 0 3px 12px rgba(50, 30, 90, 0.03);
+}
+
+.analysis-panel-heading {
+  margin-bottom: 18px;
+}
+
+.analysis-panel-heading h3 {
+  color: #342b4d;
+  font-size: 16px;
+  margin: 0 0 7px;
+}
+
+.analysis-panel-heading p {
+  color: #a09aaa;
+  font-size: 12px;
+  margin: 0;
+}
+
+.analysis-pie-chart {
+  width: 100%;
+}
+
+.analysis-legend {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 15px;
+}
+
+.analysis-legend > div {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  color: #716a80;
+  font-size: 12px;
+}
+
+.analysis-legend strong {
+  margin-left: auto;
+  color: #393047;
+}
+
+.analysis-legend-dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  flex-shrink: 0;
+}
+
+.analysis-insights {
+  background: white;
+  margin-top: 22px;
+  padding: 24px;
+  border: 1px solid #eeebf3;
+  border-radius: 14px;
+}
+
+.analysis-insights-heading h3 {
+  color: #342b4d;
+  font-size: 17px;
+  margin: 0 0 7px;
+}
+
+.analysis-insights-heading p {
+  color: #9992a5;
+  font-size: 12px;
+  margin: 0;
+}
+
+.insight-item {
+  display: flex;
+  gap: 15px;
+  align-items: flex-start;
+  padding: 18px 0;
+  border-bottom: 1px solid #f0edf4;
+}
+
+.insight-item:last-child {
+  border-bottom: none;
+  padding-bottom: 0;
+}
+
+.insight-number {
+  min-width: 36px;
+  height: 36px;
+  display: grid;
+  place-items: center;
+  background: #eee9fc;
+  color: #7557D9;
+  font-size: 12px;
+  font-weight: 700;
+  border-radius: 10px;
+}
+
+.insight-item h4 {
+  color: #443b58;
+  font-size: 14px;
+  margin: 0 0 7px;
+}
+
+.insight-item p {
+  color: #8d869a;
+  font-size: 13px;
+  line-height: 1.6;
+  margin: 0;
+}
+
+.analysis-note {
+  color: #9992a5;
+  font-size: 12px;
+  line-height: 1.6;
+  margin: 17px 2px;
+}
+
+@media (max-width: 1100px) {
+  .analysis-stats {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 750px) {
+  .analysis-chart-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 500px) {
+  .analysis-stats {
+    grid-template-columns: 1fr;
+  }
+}
+/* BỘ LỌC HỌC KỲ VÀ MÔN HỌC */
+.analysis-filters {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+  padding: 20px;
+  margin-bottom: 24px;
+  background: #ffffff;
+  border-radius: 14px;
+  box-shadow: 0 3px 12px rgba(0, 0, 0, 0.05);
+}
+
+.analysis-filter-item {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  min-width: 220px;
+}
+
+.analysis-filter-item label {
+  font-size: 14px;
+  font-weight: 600;
+  color: #33334d;
+}
+
+.analysis-filter-item select {
+  padding: 11px 14px;
+  border: 1px solid #dedee8;
+  border-radius: 8px;
+  background: #ffffff;
+  color: #33334d;
+  font-size: 14px;
+  outline: none;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.analysis-filter-item select:focus {
+  border-color: #7557d9;
+  box-shadow: 0 0 0 3px rgba(117, 87, 217, 0.12);
+}
+
+@media (max-width: 600px) {
+  .analysis-filters {
+    flex-direction: column;
+  }
+
+  .analysis-filter-item {
+    width: 100%;
+  }
+}
+/* SỬA LỖI KHÔNG BẤM ĐƯỢC BỘ LỌC */
+.analysis-filters {
+  position: relative;
+  z-index: 100;
+  pointer-events: auto;
+}
+
+.analysis-filter-item {
+  position: relative;
+  z-index: 101;
+  pointer-events: auto;
+}
+
+.analysis-filter-item select {
+  position: relative;
+  z-index: 102;
+  width: 100%;
+  min-height: 42px;
+  pointer-events: auto;
+  cursor: pointer;
+}

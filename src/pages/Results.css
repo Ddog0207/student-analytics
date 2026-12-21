@@ -1,0 +1,411 @@
+
+.results-page {
+  width: 100%;
+}
+
+.results-stats {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 18px;
+  margin-bottom: 22px;
+}
+
+.results-stat-card,
+.results-panel {
+  background: white;
+  border: 1px solid #eeebf3;
+  border-radius: 14px;
+  padding: 22px;
+}
+
+.results-stat-card span {
+  color: #9992a5;
+  font-size: 13px;
+}
+
+.results-stat-card h2 {
+  color: #7557d9;
+  font-size: 27px;
+  margin: 12px 0 0;
+}
+
+.results-title h2 {
+  color: #342b4d;
+  font-size: 20px;
+  margin: 0 0 8px;
+}
+
+.results-title p {
+  color: #9992a5;
+  font-size: 13px;
+  margin: 0;
+}
+
+.results-toolbar {
+  display: flex;
+  gap: 12px;
+  margin: 22px 0;
+}
+
+.results-toolbar input,
+.results-toolbar select {
+  border: 1px solid #e8e4ef;
+  border-radius: 9px;
+  padding: 13px;
+  font-size: 13px;
+  outline: none;
+  background: white;
+}
+
+.results-toolbar input {
+  flex: 1;
+  min-width: 180px;
+}
+
+.results-toolbar input:focus,
+.results-toolbar select:focus {
+  border-color: #7557d9;
+}
+
+.results-table-wrapper {
+  width: 100%;
+  overflow-x: auto;
+}
+
+.results-table {
+  width: 100%;
+  min-width: 1200px;
+  border-collapse: collapse;
+}
+.results-table th {
+  background: #f8f7fb;
+  color: #837b94;
+  font-size: 12px;
+  padding: 15px 12px;
+  text-align: left;
+  white-space: nowrap;
+}
+
+.results-table td {
+  padding: 15px 12px;
+  border-bottom: 1px solid #f0edf4;
+  color: #5d566a;
+  font-size: 13px;
+}
+
+.result-badge {
+  padding: 6px 10px;
+  border-radius: 20px;
+  font-size: 11px;
+  font-weight: 600;
+}
+
+.result-badge.pass {
+  color: #21965b;
+  background: #e5f8ed;
+}
+
+.result-badge.fail {
+  color: #d34b4b;
+  background: #ffe8e8;
+}
+
+.no-result {
+  text-align: center;
+  padding: 30px !important;
+}
+
+.results-footer {
+  color: #9992a5;
+  font-size: 12px;
+  margin: 18px 0 0;
+}
+
+@media (max-width: 900px) {
+  .results-stats {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 550px) {
+  .results-stats {
+    grid-template-columns: 1fr;
+  }
+
+  .results-toolbar {
+    flex-direction: column;
+  }
+}
+
+/* NÚT THÊM KẾT QUẢ */
+.add-result-button {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 11px 16px;
+  border: none;
+  border-radius: 9px;
+  background: #7557d9;
+  color: white;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.add-result-button:hover {
+  background: #6444c6;
+}
+
+.add-result-button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+/* MODAL NHẬP ĐIỂM */
+.result-modal-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 1000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  background: rgba(35, 25, 55, 0.5);
+  overflow-y: auto;
+}
+
+.result-modal {
+  width: 100%;
+  max-width: 650px;
+  max-height: 90vh;
+  overflow-y: auto;
+  background: white;
+  border-radius: 16px;
+  padding: 26px;
+  box-shadow: 0 15px 50px rgba(0, 0, 0, 0.15);
+}
+
+.result-modal-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 22px;
+}
+
+.result-modal-heading h2 {
+  margin: 0 0 7px;
+  color: #342b4d;
+  font-size: 21px;
+}
+
+.result-modal-heading p {
+  margin: 0;
+  color: #9992a5;
+  font-size: 13px;
+}
+
+.result-close-button {
+  border: none;
+  background: #f4f1f9;
+  color: #625873;
+  padding: 8px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.result-modal > label,
+.result-score-grid label {
+  display: block;
+  color: #514963;
+  font-size: 13px;
+  font-weight: 600;
+  margin: 13px 0 7px;
+}
+
+.result-modal > input,
+.result-modal > select,
+.result-score-grid input {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 12px;
+  border: 1px solid #e7e2ef;
+  border-radius: 8px;
+  outline: none;
+  background: white;
+  color: #514963;
+  font-size: 13px;
+}
+
+.result-modal input:focus,
+.result-modal select:focus {
+  border-color: #7557d9;
+}
+
+.result-score-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 10px 15px;
+  margin-top: 12px;
+}
+
+.result-score-grid label {
+  min-height: 16px;
+}
+
+.result-form-note {
+  margin: 18px 0;
+  color: #81798f;
+  font-size: 12px;
+  line-height: 1.5;
+}
+
+.result-modal-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 10px;
+  margin-top: 22px;
+}
+
+.result-cancel-button,
+.result-save-button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  border: none;
+  border-radius: 8px;
+  padding: 11px 17px;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.result-cancel-button {
+  background: #f1eef6;
+  color: #6f667e;
+}
+
+.result-save-button {
+  background: #7557d9;
+  color: white;
+}
+
+.result-save-button:disabled,
+.result-cancel-button:disabled,
+.result-close-button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+@media (max-width: 550px) {
+  .result-modal {
+    padding: 18px;
+  }
+
+  .result-score-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .results-heading {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 15px;
+  }
+}
+
+/* NÚT SỬA ĐIỂM */
+.edit-result-button {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 7px 11px;
+  border: 1px solid #ded5f5;
+  border-radius: 7px;
+  background: #f3efff;
+  color: #7557d9;
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+.edit-result-button:hover {
+  background: #e8e0ff;
+}
+
+/* THÔNG TIN KẾT QUẢ ĐANG SỬA */
+.edit-result-info {
+  background: #f8f6fc;
+  padding: 12px 15px;
+  border-radius: 9px;
+  margin-bottom: 15px;
+}
+
+.edit-result-info p {
+  color: #625873;
+  font-size: 13px;
+  margin: 7px 0;
+}
+
+.result-actions {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+}
+
+.delete-result-button {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 7px 11px;
+  border: 1px solid #f4d0d0;
+  border-radius: 7px;
+  background: #fff0f0;
+  color: #d34b4b;
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+.delete-result-button:hover {
+  background: #ffe2e2;
+}
+
+.delete-result-button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+/* NHOM NUT TREN DAU BANG KET QUA */
+.results-header-actions {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+/* NUT XUAT EXCEL */
+.export-excel-button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 11px 16px;
+  border: 1px solid #24945b;
+  border-radius: 9px;
+  background: #eaf7ef;
+  color: #24945b;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.export-excel-button:hover {
+  background: #d9f1e3;
+}
+
+@media (max-width: 600px) {
+  .results-header-actions {
+    flex-wrap: wrap;
+  }
+}

@@ -1,0 +1,375 @@
+
+.students-page {
+  margin-top: 22px;
+}
+
+.students-summary {
+  background: white;
+  border: 1px solid #efedf4;
+  border-radius: 13px;
+  padding: 22px;
+  display: flex;
+  align-items: center;
+  gap: 17px;
+  width: 280px;
+  margin-bottom: 20px;
+}
+
+.students-summary-icon {
+  width: 52px;
+  height: 52px;
+  background: #eee8ff;
+  color: #7557d9;
+  border-radius: 13px;
+  display: grid;
+  place-items: center;
+}
+
+.students-summary span {
+  color: #9992aa;
+  font-size: 12px;
+}
+
+.students-summary h2 {
+  color: #342b4d;
+  font-size: 25px;
+  margin: 5px 0;
+}
+
+.students-summary small {
+  color: #aaa5b5;
+  font-size: 10px;
+}
+
+.students-panel {
+  background: white;
+  border: 1px solid #efedf4;
+  border-radius: 13px;
+  padding: 24px;
+}
+
+.students-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+  margin-bottom: 23px;
+}
+
+.students-heading h2 {
+  font-size: 17px;
+  color: #342b4d;
+  margin: 0 0 7px;
+}
+
+.students-heading p {
+  font-size: 12px;
+  color: #9992aa;
+  margin: 0;
+}
+
+.add-student-button {
+  border: none;
+  background: #7557d9;
+  color: white;
+  border-radius: 8px;
+  padding: 12px 16px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 12px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.add-student-button:hover,
+.save-student-button:hover {
+  background: #6243c4;
+}
+
+.students-toolbar {
+  display: flex;
+  gap: 13px;
+  margin-bottom: 20px;
+}
+
+.student-search,
+.student-filter {
+  height: 43px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  border: 1px solid #eae7f0;
+  border-radius: 8px;
+  padding: 0 13px;
+  color: #9992aa;
+  background: white;
+}
+
+.student-search {
+  flex: 1;
+}
+
+.student-search input {
+  width: 100%;
+  border: none;
+  outline: none;
+  color: #342b4d;
+  font-size: 12px;
+}
+
+.student-search input::placeholder {
+  color: #aaa5b5;
+}
+
+.student-filter select {
+  border: none;
+  outline: none;
+  background: transparent;
+  color: #625a75;
+  font-size: 12px;
+  cursor: pointer;
+}
+
+.students-table-wrapper {
+  width: 100%;
+  overflow-x: auto;
+}
+
+.students-table {
+  width: 100%;
+  min-width: 700px;
+  border-collapse: collapse;
+  text-align: left;
+}
+
+.students-table th {
+  background: #faf9fc;
+  color: #9992aa;
+  padding: 15px 13px;
+  font-size: 11px;
+  font-weight: 600;
+}
+
+.students-table td {
+  padding: 16px 13px;
+  border-bottom: 1px solid #f1eff5;
+  color: #777287;
+  font-size: 12px;
+}
+
+.student-id {
+  color: #7557d9;
+}
+
+.student-fullname {
+  color: #342b4d !important;
+  font-weight: bold;
+}
+
+.class-label {
+  background: #eee8ff;
+  color: #7557d9;
+  border-radius: 6px;
+  padding: 6px 9px;
+  font-size: 10px;
+  font-weight: bold;
+}
+
+.no-students {
+  text-align: center;
+  padding: 35px !important;
+  color: #9992aa !important;
+}
+
+.students-table-footer {
+  border-top: 1px solid #f1eff5;
+  padding-top: 17px;
+  margin-top: 5px;
+  font-size: 11px;
+  color: #9992aa;
+}
+
+.student-modal-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 1000;
+  background: rgba(35, 25, 55, 0.45);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+}
+
+.student-modal {
+  width: 100%;
+  max-width: 470px;
+  max-height: 90vh;
+  overflow-y: auto;
+  background: white;
+  border-radius: 15px;
+  padding: 27px;
+  box-shadow: 0 15px 50px #21153c30;
+}
+
+.student-modal-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 23px;
+}
+
+.student-modal-heading h2 {
+  font-size: 20px;
+  color: #342b4d;
+  margin: 0 0 7px;
+}
+
+.student-modal-heading p {
+  color: #9992aa;
+  font-size: 12px;
+  margin: 0;
+}
+
+.close-modal-button {
+  background: #f5f2fb;
+  color: #777287;
+  border: none;
+  border-radius: 8px;
+  width: 35px;
+  height: 35px;
+  display: grid;
+  place-items: center;
+  cursor: pointer;
+}
+
+.student-modal label {
+  display: block;
+  color: #625a75;
+  font-size: 12px;
+  font-weight: bold;
+  margin: 15px 0 8px;
+}
+
+.student-modal input,
+.student-modal select {
+  width: 100%;
+  height: 43px;
+  border: 1px solid #eae7f0;
+  border-radius: 8px;
+  padding: 0 12px;
+  outline: none;
+  font-size: 12px;
+  color: #342b4d;
+  background: white;
+}
+
+.student-modal input:focus,
+.student-modal select:focus {
+  border-color: #8061d9;
+}
+
+.student-modal-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 10px;
+  margin-top: 25px;
+}
+
+.cancel-student-button,
+.save-student-button {
+  border: none;
+  border-radius: 8px;
+  padding: 11px 15px;
+  font-size: 12px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.cancel-student-button {
+  color: #777287;
+  background: #f3f1f7;
+}
+
+.save-student-button {
+  color: white;
+  background: #7557d9;
+  display: flex;
+  align-items: center;
+  gap: 7px;
+}
+
+@media (max-width: 650px) {
+  .students-heading {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .students-toolbar {
+    flex-direction: column;
+  }
+
+  .student-filter {
+    justify-content: space-between;
+  }
+
+  .students-summary {
+    width: 100%;
+  }
+
+  .students-panel {
+    padding: 15px;
+  }
+}
+
+/* CAC NUT THAO TAC SINH VIEN */
+.student-actions {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  white-space: nowrap;
+}
+
+.edit-student-button,
+.delete-student-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+  padding: 7px 10px;
+  border-radius: 7px;
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.edit-student-button {
+  border: 1px solid #ded5f5;
+  background: #f3efff;
+  color: #7557d9;
+}
+
+.edit-student-button:hover {
+  background: #e8e0ff;
+}
+
+.delete-student-button {
+  border: 1px solid #f4d0d0;
+  background: #fff0f0;
+  color: #d34b4b;
+}
+
+.delete-student-button:hover {
+  background: #ffe2e2;
+}
+
+.edit-student-button:disabled,
+.delete-student-button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+/* TANG CHIEU RONG BANG */
+.students-table {
+  min-width: 900px;
+}
